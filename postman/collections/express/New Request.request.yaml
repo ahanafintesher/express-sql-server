@@ -1,0 +1,17 @@
+$kind: http-request
+url: http://localhost:5000/api/v1/users
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\": \"iram\",\r
+
+    \     \"email\": \"ahanafintesher06@email.com\",\r
+
+    \    \"age\": 20,\r
+
+    \   \r
+
+    }"
+order: 1000
