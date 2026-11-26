@@ -1,17 +1,17 @@
 $kind: http-request
-url: http://localhost:5000/api/v1/users
+url: http://localhost:5000/api/v1/auth/login
 method: POST
+headers:
+  Authorization: "{{json_web_token_16rl}}"
 body:
   type: json
   content: "{\r
 
-    \    \"name\": \"iram\",\r
+    \    \"email\": \"asfi06@email.com\",\r
 
-    \     \"email\": \"ahanafintesher06@email.com\",\r
-
-    \    \"age\": 20,\r
-
-    \   \r
+    \    \"password\": \"hello\"\r
 
     }"
+auth:
+  type: noauth
 order: 1000
